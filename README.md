@@ -2,7 +2,7 @@
 
 Computer Engineering student from Brașov, Romania.
 
-🏎️ **Bluestreamline EV Software department member
+🏎️ **[BlueStreamline EV]** Software department member
 
 | Project | Stack | Link |
 | :--- | :--- | :--- |
